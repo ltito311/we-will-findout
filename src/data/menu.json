@@ -1,0 +1,155 @@
+{
+  "currency": "JMD",
+  "shakes": [
+    {
+      "id": "blueberry",
+      "name": "Blueberry Shake",
+      "description": "Real blueberries blended thick, whipped cream, berry drizzle.",
+      "price": null,
+      "liquid": "#8a5fa8",
+      "cream": "#f7f1e4",
+      "straw": "#8a5f43",
+      "garnish": {
+        "label": "Blueberries",
+        "color": "#3b4a7a",
+        "size": 0.16
+      },
+      "image": "/shakes/blueberry.webp",
+      "available": true,
+      "placeholder": false
+    },
+    {
+      "id": "double-dark-chocolate",
+      "name": "Double Dark Chocolate",
+      "description": "Dark chocolate twice over — fudge drizzle, chocolate curls.",
+      "price": null,
+      "liquid": "#2e1a10",
+      "cream": "#4a2f1c",
+      "straw": "#6b4025",
+      "garnish": {
+        "label": "Chocolate curls",
+        "color": "#4a2c17",
+        "size": 0.14
+      },
+      "image": "/shakes/double-dark-chocolate.webp",
+      "available": true,
+      "placeholder": false
+    },
+    {
+      "id": "vanilla",
+      "name": "Vanilla Shake",
+      "description": "Vanilla bean classic with caramel drizzle and white curls.",
+      "price": null,
+      "liquid": "#f0e6cd",
+      "cream": "#faf4e6",
+      "straw": "#8a5f3c",
+      "garnish": {
+        "label": "Vanilla curls",
+        "color": "#e8d9b0",
+        "size": 0.13
+      },
+      "image": "/shakes/vanilla.webp",
+      "available": true,
+      "placeholder": false
+    },
+    {
+      "id": "banana-split",
+      "name": "Banana Split Shake",
+      "description": "The sundae in a cup — banana, cream and a cherry on top.",
+      "price": null,
+      "liquid": "#f2dc9b",
+      "cream": "#f7f1e4",
+      "straw": "#8a5f43",
+      "garnish": {
+        "label": "Banana slices",
+        "color": "#e9c96d",
+        "size": 0.17
+      },
+      "image": null,
+      "available": true,
+      "placeholder": false
+    },
+    {
+      "id": "cookies-and-cream",
+      "name": "Cookies & Cream",
+      "description": "Crushed chocolate cookies folded through sweet cream.",
+      "price": null,
+      "liquid": "#d8d2c6",
+      "cream": "#efe9dc",
+      "straw": "#5a463a",
+      "garnish": {
+        "label": "Cookie pieces",
+        "color": "#2c211a",
+        "size": 0.15
+      },
+      "image": "/shakes/cookies-and-cream.webp",
+      "available": true,
+      "placeholder": true
+    }
+  ],
+  "food": [
+    {
+      "id": "f-breakfast-1",
+      "name": "Breakfast plate",
+      "description": "Sample listing — final breakfast menu being confirmed with the café.",
+      "price": null,
+      "category": "Breakfast",
+      "available": true,
+      "placeholder": true
+    },
+    {
+      "id": "f-breakfast-2",
+      "name": "Omelette & toast",
+      "description": "Sample listing — final breakfast menu being confirmed with the café.",
+      "price": null,
+      "category": "Breakfast",
+      "available": true,
+      "placeholder": true
+    },
+    {
+      "id": "f-lunch-1",
+      "name": "Lunch special of the day",
+      "description": "Sample listing — final lunch menu being confirmed with the café.",
+      "price": null,
+      "category": "Lunch",
+      "available": true,
+      "placeholder": true
+    },
+    {
+      "id": "f-lunch-2",
+      "name": "Wrap & fries",
+      "description": "Sample listing — final lunch menu being confirmed with the café.",
+      "price": null,
+      "category": "Lunch",
+      "available": true,
+      "placeholder": true
+    },
+    {
+      "id": "f-snacks-1",
+      "name": "Pastries & sweet treats",
+      "description": "Sample listing — final snack menu being confirmed with the café.",
+      "price": null,
+      "category": "Snacks & Sides",
+      "available": true,
+      "placeholder": true
+    },
+    {
+      "id": "f-drinks-1",
+      "name": "Fresh brewed coffee",
+      "description": "Sample listing — final drinks menu being confirmed with the café.",
+      "price": null,
+      "category": "Drinks",
+      "available": true,
+      "placeholder": true
+    },
+    {
+      "id": "f-drinks-2",
+      "name": "Natural juices",
+      "description": "Sample listing — final drinks menu being confirmed with the café.",
+      "price": null,
+      "category": "Drinks",
+      "available": true,
+      "placeholder": true
+    }
+  ]
+}

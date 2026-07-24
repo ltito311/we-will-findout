@@ -1,0 +1,67 @@
+@import "@fontsource-variable/fraunces";
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette — dark wood brown, sage/olive green, warm cream, gold. */
+  --color-wood-950: #1d1207;
+  --color-wood-900: #2a1b10;
+  --color-wood-800: #3b2a1e;
+  --color-wood-700: #4a3218;
+  --color-wood-600: #5f4426;
+  --color-wood-500: #7a5a35;
+
+  --color-olive-800: #3f4a28;
+  --color-olive-700: #4f5d33;
+  --color-olive-600: #64753f;
+  --color-olive-500: #7d914e;
+  --color-olive-400: #97ab63;
+
+  --color-leaf-500: #8cc63f;
+
+  --color-cream-50: #faf6ec;
+  --color-cream-100: #f3ecdb;
+  --color-cream-200: #e9dfc6;
+  --color-cream-300: #dcd0af;
+
+  --color-gold-600: #b08a35;
+  --color-gold-500: #c9a24b;
+  --color-gold-400: #d9b96f;
+
+  --font-display: "Fraunces Variable", Georgia, "Times New Roman", serif;
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream-50 text-wood-800 font-sans antialiased;
+}
+
+/* Anchored sections should land below the sticky nav. */
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+::selection {
+  background: var(--color-olive-500);
+  color: var(--color-cream-50);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
